@@ -1,0 +1,36 @@
+{
+  "name": "alan-mvp",
+  "version": "1.0.0",
+  "description": "ALAN - Smart Lifestyle Platform MVP",
+  "main": "server/index.js",
+  "dependencies": {
+    "react": "18.3.1",
+    "react-native": "0.72.6",
+    "concurrently": "^8.2.2"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd server && npm run dev",
+    "client:dev": "cd client && npm run dev",
+    "build": "npm run server:build && npm run client:build",
+    "server:build": "cd server && npm run build",
+    "client:build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "setup": "npm install && cd server && npm install && cd ../client && npm install",
+    "test": "npm run server:test && npm run client:test",
+    "server:test": "cd server && npm test",
+    "client:test": "cd client && npm test"
+  },
+  "keywords": [
+    "alan",
+    "restaurant-booking",
+    "food-delivery",
+    "myanmar",
+    "mobile-app",
+    "qr-code",
+    "payment"
+  ],
+  "author": "ALAN Team",
+  "license": "MIT",
+  "devDependencies": {}
+}
